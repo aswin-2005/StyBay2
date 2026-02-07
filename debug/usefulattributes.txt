@@ -1,0 +1,57 @@
+useful
+------
+id
+name
+mrp
+manufacturer
+colournames[]
+colours
+    id
+    label
+    url
+    image
+baseColour
+media
+    images[]
+        url
+analytics
+    articleType
+    gender
+    brand
+    subCategory
+    masterCategory
+productdetails
+    title
+    description
+articleAttributes[]
+    name
+    value
+rating
+ratingCount
+reviews
+season
+productContentGroupEntries[]
+    attributes
+        value
+descriptors
+    title
+    description
+flags
+    outofstock
+    exchangable
+    returnable
+    openboxpickup
+    tryandbuy
+    cod
+sizes
+    label
+    measurements
+        name
+        value
+discounts
+    discountPercent
+    timerStart
+    timerEnd
+price
+discountedPrice
+landingPageurl

@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+demjson3
+selectolax
+
+torch
+torchvision
+torchaudio
+open_clip_torch
+numpy

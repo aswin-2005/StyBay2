@@ -1,0 +1,443 @@
+[
+    {
+        "segment": "Men",
+        "url": "/shop/men",
+        "count": 5,
+        "total_count": 29,
+        "categories": [
+            {
+                "category": "Topwear",
+                "url": "/men-topwear",
+                "count": 8,
+                "subcategories": [
+                    {
+                        "item": "T-Shirts",
+                        "url": "/men-tshirts"
+                    },
+                    {
+                        "item": "Casual Shirts",
+                        "url": "/men-casual-shirts"
+                    },
+                    {
+                        "item": "Formal Shirts",
+                        "url": "/men-formal-shirts"
+                    },
+                    {
+                        "item": "Sweatshirts",
+                        "url": "/men-sweatshirts"
+                    },
+                    {
+                        "item": "Sweaters",
+                        "url": "/men-sweaters"
+                    },
+                    {
+                        "item": "Jackets",
+                        "url": "/men-jackets"
+                    },
+                    {
+                        "item": "Blazers & Coats",
+                        "url": "/men-blazers"
+                    },
+                    {
+                        "item": "Suits",
+                        "url": "/men-suits"
+                    }
+                ]
+            },
+            {
+                "category": "Indian & Festive Wear",
+                "url": "/men-ethnic-wear",
+                "count": 4,
+                "subcategories": [
+                    {
+                        "item": "Kurtas & Kurta Sets",
+                        "url": "/men-kurtas"
+                    },
+                    {
+                        "item": "Sherwanis",
+                        "url": "/sherwani"
+                    },
+                    {
+                        "item": "Nehru Jackets",
+                        "url": "/nehru-jackets"
+                    },
+                    {
+                        "item": "Dhotis",
+                        "url": "/dhoti"
+                    }
+                ]
+            },
+            {
+                "category": "Bottomwear",
+                "url": "/men-bottomwear",
+                "count": 5,
+                "subcategories": [
+                    {
+                        "item": "Jeans",
+                        "url": "/men-jeans"
+                    },
+                    {
+                        "item": "Casual Trousers",
+                        "url": "/men-casual-trousers"
+                    },
+                    {
+                        "item": "Formal Trousers",
+                        "url": "/men-formal-trousers"
+                    },
+                    {
+                        "item": "Shorts",
+                        "url": "/mens-shorts"
+                    },
+                    {
+                        "item": "Track Pants & Joggers",
+                        "url": "/men-trackpants"
+                    }
+                ]
+            },
+            {
+                "category": "Innerwear & Sleepwear",
+                "url": "/men-innerwear",
+                "count": 5,
+                "subcategories": [
+                    {
+                        "item": "Briefs & Trunks",
+                        "url": "/men-briefs-and-trunks"
+                    },
+                    {
+                        "item": "Boxers",
+                        "url": "/men-boxers"
+                    },
+                    {
+                        "item": "Vests",
+                        "url": "/men-innerwear-vests"
+                    },
+                    {
+                        "item": "Sleepwear & Loungewear",
+                        "url": "/men-nightwear"
+                    },
+                    {
+                        "item": "Thermals",
+                        "url": "/men-thermals"
+                    }
+                ]
+            },
+            {
+                "category": "Sports & Active Wear",
+                "url": "/men-sports-wear",
+                "count": 7,
+                "subcategories": [
+                    {
+                        "item": "Sports Shoes",
+                        "url": "/men-sports-shoes"
+                    },
+                    {
+                        "item": "Sports Sandals",
+                        "url": "/men-sports-sandals"
+                    },
+                    {
+                        "item": "Active T-Shirts",
+                        "url": "/men-sports-wear-tshirts"
+                    },
+                    {
+                        "item": "Track Pants & Shorts",
+                        "url": "/men-trackpants-shorts"
+                    },
+                    {
+                        "item": "Tracksuits",
+                        "url": "/men-tracksuits"
+                    },
+                    {
+                        "item": "Jackets & Sweatshirts",
+                        "url": "/men-sports-jackets"
+                    },
+                    {
+                        "item": "Swimwear",
+                        "url": "/men-swimwear"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "segment": "Women",
+        "url": "/shop/women",
+        "count": 4,
+        "total_count": 30,
+        "categories": [
+            {
+                "category": "Indian & Fusion Wear",
+                "url": "/fusion-wear",
+                "count": 10,
+                "subcategories": [
+                    {
+                        "item": "Kurtas & Suits",
+                        "url": "/women-kurtas-kurtis-suits"
+                    },
+                    {
+                        "item": "Kurtis, Tunics & Tops",
+                        "url": "/ethnic-tops"
+                    },
+                    {
+                        "item": "Sarees",
+                        "url": "/saree"
+                    },
+                    {
+                        "item": "Ethnic Wear",
+                        "url": "/women-ethnic-wear"
+                    },
+                    {
+                        "item": "Leggings, Salwars & Churidars",
+                        "url": "/women-ethnic-bottomwear?f=categories%3AChuridar%2CLeggings%2CSalwar"
+                    },
+                    {
+                        "item": "Skirts & Palazzos",
+                        "url": "/skirts-palazzos"
+                    },
+                    {
+                        "item": "Dress Materials",
+                        "url": "/dress-material"
+                    },
+                    {
+                        "item": "Lehenga Cholis",
+                        "url": "/lehenga-choli"
+                    },
+                    {
+                        "item": "Dupattas & Shawls",
+                        "url": "/dupatta-shawl"
+                    },
+                    {
+                        "item": "Jackets",
+                        "url": "/women-jackets"
+                    }
+                ]
+            },
+            {
+                "category": "Western Wear",
+                "url": "/womens-western-wear",
+                "count": 13,
+                "subcategories": [
+                    {
+                        "item": "Dresses",
+                        "url": "/dresses?f=Gender%3Amen%20women%2Cwomen"
+                    },
+                    {
+                        "item": "Tops",
+                        "url": "/tops"
+                    },
+                    {
+                        "item": "Tshirts",
+                        "url": "/myntra-fashion-store?f=Categories%3ATshirts%3A%3AGender%3Amen%20women%2Cwomen"
+                    },
+                    {
+                        "item": "Jeans",
+                        "url": "/women-jeans"
+                    },
+                    {
+                        "item": "Trousers & Capris",
+                        "url": "/women-trousers"
+                    },
+                    {
+                        "item": "Shorts & Skirts",
+                        "url": "/women-shorts-skirts"
+                    },
+                    {
+                        "item": "Co-ords",
+                        "url": "/myntra-fashion-store?f=Categories%3AClothing%20Set%2CCo-Ords%3A%3AGender%3Amen%20women%2Cwomen"
+                    },
+                    {
+                        "item": "Playsuits",
+                        "url": "/playsuit?f=Gender%3Amen%20women%2Cwomen"
+                    },
+                    {
+                        "item": "Jumpsuits",
+                        "url": "/jumpsuits?f=Gender%3Amen%20women%2Cwomen"
+                    },
+                    {
+                        "item": "Shrugs",
+                        "url": "/women-shrugs"
+                    },
+                    {
+                        "item": "Sweaters & Sweatshirts",
+                        "url": "/women-sweaters-sweatshirts"
+                    },
+                    {
+                        "item": "Jackets & Coats",
+                        "url": "/women-jackets-coats"
+                    },
+                    {
+                        "item": "Blazers & Waistcoats",
+                        "url": "/women-blazers-waistcoats"
+                    }
+                ]
+            },
+            {
+                "category": "Sports & Active Wear",
+                "url": "/women-sportswear",
+                "count": 1,
+                "subcategories": [
+                    {
+                        "item": "Clothing",
+                        "url": "/women-sportswear-clothing"
+                    }
+                ]
+            },
+            {
+                "category": "Lingerie & Sleepwear",
+                "url": "/lingerie-and-loungewear1",
+                "count": 6,
+                "subcategories": [
+                    {
+                        "item": "Bra",
+                        "url": "/bra"
+                    },
+                    {
+                        "item": "Briefs",
+                        "url": "/women-briefs"
+                    },
+                    {
+                        "item": "Shapewear",
+                        "url": "/women-clothing-shapewear"
+                    },
+                    {
+                        "item": "Sleepwear & Loungewear",
+                        "url": "/women-loungewear-and-nightwear"
+                    },
+                    {
+                        "item": "Swimwear",
+                        "url": "/women-swimwear"
+                    },
+                    {
+                        "item": "Camisoles & Thermals",
+                        "url": "/camisoles-and-thermals"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "segment": "Kids",
+        "url": "/shop/kids",
+        "count": 2,
+        "total_count": 26,
+        "categories": [
+            {
+                "category": "Boys Clothing",
+                "url": "/boy",
+                "count": 12,
+                "subcategories": [
+                    {
+                        "item": "T-Shirts",
+                        "url": "/boy-tshirts"
+                    },
+                    {
+                        "item": "Shirts",
+                        "url": "/boy-shirts"
+                    },
+                    {
+                        "item": "Shorts",
+                        "url": "/boy-shorts"
+                    },
+                    {
+                        "item": "Jeans",
+                        "url": "/boy-jeans"
+                    },
+                    {
+                        "item": "Trousers",
+                        "url": "/boy-trousers"
+                    },
+                    {
+                        "item": "Clothing Sets",
+                        "url": "/boy-clothing-sets"
+                    },
+                    {
+                        "item": "Ethnic Wear",
+                        "url": "/boy-ethnic-wear"
+                    },
+                    {
+                        "item": "Track Pants & Pyjamas",
+                        "url": "/boy-trackpants"
+                    },
+                    {
+                        "item": "Jacket, Sweater & Sweatshirts",
+                        "url": "/boy-winter-wear"
+                    },
+                    {
+                        "item": "Party Wear",
+                        "url": "/boy-party-wear"
+                    },
+                    {
+                        "item": "Innerwear & Thermals",
+                        "url": "/boy-innerwear"
+                    },
+                    {
+                        "item": "Nightwear & Loungewear",
+                        "url": "/boy-nightwear"
+                    }
+                ]
+            },
+            {
+                "category": "Girls Clothing",
+                "url": "/girl",
+                "count": 14,
+                "subcategories": [
+                    {
+                        "item": "Dresses",
+                        "url": "/girl-dresses"
+                    },
+                    {
+                        "item": "Tops",
+                        "url": "/girl-tops"
+                    },
+                    {
+                        "item": "Tshirts",
+                        "url": "/girl-tshirts"
+                    },
+                    {
+                        "item": "Clothing Sets",
+                        "url": "/girl-clothing-sets"
+                    },
+                    {
+                        "item": "Lehenga choli",
+                        "url": "/girl-lehenga-choli"
+                    },
+                    {
+                        "item": "Kurta Sets",
+                        "url": "/girl-kurta-sets"
+                    },
+                    {
+                        "item": "Party wear",
+                        "url": "/girl-party-wear"
+                    },
+                    {
+                        "item": "Dungarees & Jumpsuits",
+                        "url": "/girl-jumpsuits"
+                    },
+                    {
+                        "item": "Skirts & shorts",
+                        "url": "/girl-skirts-and-shorts"
+                    },
+                    {
+                        "item": "Tights & Leggings",
+                        "url": "/girl-tights-and-leggings"
+                    },
+                    {
+                        "item": "Jeans, Trousers & Capris",
+                        "url": "/girl-bottom-wear"
+                    },
+                    {
+                        "item": "Jacket, Sweater & Sweatshirts",
+                        "url": "/girl-winter-wear"
+                    },
+                    {
+                        "item": "Innerwear & Thermals",
+                        "url": "/girl-innerwear-and-thermals"
+                    },
+                    {
+                        "item": "Nightwear & Loungewear",
+                        "url": "/girl-nightwear"
+                    }
+                ]
+            }
+        ]
+    }
+]

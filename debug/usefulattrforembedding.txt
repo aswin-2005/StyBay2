@@ -1,0 +1,6 @@
+name
+baseColour
+articleAttributes[]
+productDetails[]
+descriptors[]
+season
